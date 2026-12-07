@@ -28,14 +28,14 @@ on:
     #
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     #
-    # 计划时间使用 UTC。北京时间 08:33 至 20:33，每两小时运行一次。
-    # Runs every two hours from 08:33 through 20:33 Beijing time.
+    # 计划时间使用 UTC。北京时间 08:30 至 22:30，每两小时运行一次。
+    # Runs every two hours from 08:30 through 22:30 Beijing time.
     #
     # 示例 / Examples:
     #   "15 * * * *"     → 每小时第15分钟 / minute 15 every hour
     #   "30 0-14 * * *"  → 北京时间 8:00-22:00 每小时第30分钟 / Beijing 8am-10pm
     #
-    - cron: "33 0-12/2 * * *"
+    - cron: "30 0-14/2 * * *"
 
   workflow_dispatch:
 
