@@ -1,0 +1,15 @@
+name: Temporary scheduler diagnostic
+
+on:
+  schedule:
+    - cron: "18,22 3 8 12 *"
+
+permissions: {}
+
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Record scheduled execution
+        run: date --utc --iso-8601=seconds
